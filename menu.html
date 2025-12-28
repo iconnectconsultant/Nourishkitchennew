@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#0b0b0e"/>
+  <title>Menu — Nourish Kitchen</title>
+  <meta name="description" content="Nourish Kitchen — Cloud Kitchen • Tiffin Services • Cafe | Jagatpura, Jaipur"/>
+  <link rel="icon" type="image/svg+xml" href="./assets/img/logo.svg"/>
+  <link rel="preload" href="./assets/css/styles.css" as="style"/>
+  <link rel="stylesheet" href="./assets/css/styles.css"/>
+</head>
+<body>
+  <div class="bg-hero" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="./index.html">
+          <div class="mark"><img src="./assets/img/logo.svg" alt="Nourish Kitchen logo"/></div>
+          <div class="title">
+            <strong>Nourish Kitchen</strong>
+            <span>Cloud Kitchen • Tiffin • Cafe</span>
+          </div>
+        </a>
+
+        <div class="navlinks" role="navigation" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a href="./menu.html">Menu</a>
+          <a href="./offers.html">Offers</a>
+          <a href="./contact.html">Contact</a>
+        </div>
+
+        <div class="actions">
+          <a class="btn ghost" href="./contact.html#order">Order Now</a>
+</div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="navdrawer" data-nav-drawer aria-hidden="true">
+    <div class="navpanel">
+      <div class="navpanel-top">
+        <div class="brand-mini">
+          <div class="mark"><img src="./assets/img/logo.svg" alt="Nourish Kitchen logo"/></div>
+          <div class="title">
+            <strong>Nourish Kitchen</strong>
+            <span>Cloud Kitchen • Tiffin • Cafe</span>
+          </div>
+        </div>
+        <button class="iconbtn" data-nav-close aria-label="Close menu" title="Close">✕</button>
+      </div>
+
+      <div class="navpanel-links">
+        <a href="./index.html">Home</a>
+        <a href="./menu.html">Menu</a>
+        <a href="./offers.html">Offers</a>
+        <a href="./contact.html">Contact</a>
+      </div>
+
+      <div class="navpanel-cta">
+        <a class="btn" href="./menu.html">Explore Menu</a>
+        <a class="btn ghost" href="./contact.html#order">WhatsApp Order</a>
+      </div>
+    </div>
+    <div class="navbackdrop" data-nav-close></div>
+  </div>
+
+
+  
+<main class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Menu</h2>
+        <p>Signature tiffins, cloud kitchen specials, and café favourites. Edit the data file to update instantly.</p>
+      </div>
+      <div class="pills" style="margin:0">
+        <span class="pill">Veg</span>
+        <span class="pill">Non‑Veg</span>
+        <span class="pill">Custom Spice</span>
+      </div>
+    </div>
+
+    <div class="menu-wrap">
+      <aside class="sidebar reveal">
+        <div class="side-title">Categories</div>
+        <div data-categories></div>
+        <div class="note" style="margin-top:12px">
+          Want exact menu? Replace these demo items with your final menu and we are done.
+        </div>
+      </aside>
+
+      <div class="menu-items" data-menu-content></div>
+    </div>
+  </div>
+</main>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div style="max-width:520px">
+          <b>Nourish Kitchen</b>
+          <div class="small">Plot 6, Flat S1, Grey Orange Apartment, Nandan Vihar, Near Mahima Panorama, Jagatpura, Jaipur</div>
+          <div class="small">Open: 24 Hours • Rating: 4.8★ (45 reviews)</div>
+        </div>
+        <div class="small" style="text-align:right; min-width:260px">
+          <div><b>Quick Links</b></div>
+          <div style="height:6px"></div>
+          <a href="./menu.html" class="small">Menu</a> ·
+          <a href="./offers.html" class="small">Offers</a> ·
+          <a href="./contact.html" class="small">Directions</a>
+          <div style="height:10px"></div>
+          <span class="small">Website designed & developed by <b>I Connect Consultants</b></span>
+        </div>
+      </div>
+      <div class="hr"></div>
+      <div class="small">© <span id="year"></span> Nourish Kitchen. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="./assets/js/menu.js"></script>
+</body>
+</html>

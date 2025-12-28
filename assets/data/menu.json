@@ -1,0 +1,86 @@
+{
+  "categories": [
+    {
+      "name": "Tiffin Services (Daily Meals)",
+      "desc": "Balanced, homestyle meals with consistent taste \u2014 ideal for students & working professionals.",
+      "items": [
+        {
+          "name": "Classic Veg Tiffin",
+          "desc": "2 sabzi + dal + rice + 6 roti + salad + pickle",
+          "price": "\u20b9129"
+        },
+        {
+          "name": "Deluxe Veg Tiffin",
+          "desc": "3 sabzi + dal + jeera rice + 6 roti + curd + salad",
+          "price": "\u20b9169"
+        },
+        {
+          "name": "Protein Boost Tiffin",
+          "desc": "Paneer/soya + dal + rice + roti + salad",
+          "price": "\u20b9189"
+        },
+        {
+          "name": "Weekly Subscription",
+          "desc": "5/6 days plan (lunch or dinner) \u2014 best value",
+          "price": "From \u20b9799"
+        }
+      ]
+    },
+    {
+      "name": "Cloud Kitchen Specials",
+      "desc": "Chef-crafted bowls & platters \u2014 perfect for quick, tasty deliveries.",
+      "items": [
+        {
+          "name": "Punjabi Thali",
+          "desc": "Paneer + dal makhani + rice + roti + raita + salad",
+          "price": "\u20b9249"
+        },
+        {
+          "name": "Chicken Tikka Platter",
+          "desc": "Smoky tikka + dips + salad + butter naan",
+          "price": "\u20b9329"
+        },
+        {
+          "name": "Rajma Chawal Bowl",
+          "desc": "Slow-cooked rajma with aromatic rice",
+          "price": "\u20b9199"
+        },
+        {
+          "name": "Egg Curry Combo",
+          "desc": "Egg curry + rice/roti + salad",
+          "price": "\u20b9219"
+        }
+      ]
+    },
+    {
+      "name": "Cafe & Quick Bites",
+      "desc": "Comfort snacks, shakes & coffee \u2014 a cozy cafe vibe.",
+      "items": [
+        {
+          "name": "Masala Fries",
+          "desc": "Crispy fries tossed in house spice",
+          "price": "\u20b999"
+        },
+        {
+          "name": "Grilled Sandwich",
+          "desc": "Cheese + veggies, served toasted",
+          "price": "\u20b9119"
+        },
+        {
+          "name": "Cold Coffee",
+          "desc": "Creamy, caf\u00e9-style blend",
+          "price": "\u20b9129"
+        },
+        {
+          "name": "Seasonal Smoothie",
+          "desc": "Fresh fruit blend (ask today\u2019s flavour)",
+          "price": "\u20b9149"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Prices are indicative for demo. Replace with your final menu easily in assets/data/menu.json.",
+    "Bulk orders for offices, events & house parties are available on request."
+  ]
+}

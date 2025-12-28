@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#0b0b0e"/>
+  <title>Offers — Nourish Kitchen</title>
+  <meta name="description" content="Nourish Kitchen — Cloud Kitchen • Tiffin Services • Cafe | Jagatpura, Jaipur"/>
+  <link rel="icon" type="image/svg+xml" href="./assets/img/logo.svg"/>
+  <link rel="preload" href="./assets/css/styles.css" as="style"/>
+  <link rel="stylesheet" href="./assets/css/styles.css"/>
+</head>
+<body>
+  <div class="bg-hero" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="./index.html">
+          <div class="mark"><img src="./assets/img/logo.svg" alt="Nourish Kitchen logo"/></div>
+          <div class="title">
+            <strong>Nourish Kitchen</strong>
+            <span>Cloud Kitchen • Tiffin • Cafe</span>
+          </div>
+        </a>
+
+        <div class="navlinks" role="navigation" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a href="./menu.html">Menu</a>
+          <a href="./offers.html">Offers</a>
+          <a href="./contact.html">Contact</a>
+        </div>
+
+        <div class="actions">
+          <a class="btn ghost" href="./contact.html#order">Order Now</a>
+</div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="navdrawer" data-nav-drawer aria-hidden="true">
+    <div class="navpanel">
+      <div class="navpanel-top">
+        <div class="brand-mini">
+          <div class="mark"><img src="./assets/img/logo.svg" alt="Nourish Kitchen logo"/></div>
+          <div class="title">
+            <strong>Nourish Kitchen</strong>
+            <span>Cloud Kitchen • Tiffin • Cafe</span>
+          </div>
+        </div>
+        <button class="iconbtn" data-nav-close aria-label="Close menu" title="Close">✕</button>
+      </div>
+
+      <div class="navpanel-links">
+        <a href="./index.html">Home</a>
+        <a href="./menu.html">Menu</a>
+        <a href="./offers.html">Offers</a>
+        <a href="./contact.html">Contact</a>
+      </div>
+
+      <div class="navpanel-cta">
+        <a class="btn" href="./menu.html">Explore Menu</a>
+        <a class="btn ghost" href="./contact.html#order">WhatsApp Order</a>
+      </div>
+    </div>
+    <div class="navbackdrop" data-nav-close></div>
+  </div>
+
+
+  
+<main class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Offers & Packages</h2>
+        <p>Keep it fresh every week — these cards are loaded from a JSON file for easy editing.</p>
+      </div>
+      <a class="btn ghost" href="./contact.html#order">Claim on WhatsApp</a>
+    </div>
+
+    <div class="offer-grid" data-offers></div>
+
+    <div class="section" style="padding-top:18px">
+      <div class="split">
+        <div class="card pad reveal">
+          <h2 style="margin:0 0 8px">Tiffin Plans (Demo)</h2>
+          <p class="sub" style="margin:0 0 14px">Simple pricing to showcase on website. Replace with real prices.</p>
+          <div class="list">
+            <div class="li"><div class="dot"></div><div><b>Weekly Plan</b><span>5/6 meals (Lunch/Dinner)</span></div></div>
+            <div class="li"><div class="dot"></div><div><b>Monthly Plan</b><span>Best value for daily subscribers</span></div></div>
+            <div class="li"><div class="dot"></div><div><b>Office Bulk</b><span>Custom menu & delivery slots</span></div></div>
+          </div>
+        </div>
+
+        <div class="card pad reveal">
+          <h2 style="margin:0 0 8px">Premium add‑ons</h2>
+          <p class="sub" style="margin:0 0 14px">Upsell options that customers love.</p>
+          <div class="list">
+            <div class="li"><div class="dot"></div><div><b>Curd / Raita</b><span>Fresh & cooling — with thalis</span></div></div>
+            <div class="li"><div class="dot"></div><div><b>Extra Roti / Rice</b><span>For bigger appetites</span></div></div>
+            <div class="li"><div class="dot"></div><div><b>Protein Bowl</b><span>Paneer/Chicken add‑on</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div style="max-width:520px">
+          <b>Nourish Kitchen</b>
+          <div class="small">Plot 6, Flat S1, Grey Orange Apartment, Nandan Vihar, Near Mahima Panorama, Jagatpura, Jaipur</div>
+          <div class="small">Open: 24 Hours • Rating: 4.8★ (45 reviews)</div>
+        </div>
+        <div class="small" style="text-align:right; min-width:260px">
+          <div><b>Quick Links</b></div>
+          <div style="height:6px"></div>
+          <a href="./menu.html" class="small">Menu</a> ·
+          <a href="./offers.html" class="small">Offers</a> ·
+          <a href="./contact.html" class="small">Directions</a>
+          <div style="height:10px"></div>
+          <span class="small">Website designed & developed by <b>I Connect Consultants</b></span>
+        </div>
+      </div>
+      <div class="hr"></div>
+      <div class="small">© <span id="year"></span> Nourish Kitchen. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="./assets/js/offers.js"></script>
+</body>
+</html>

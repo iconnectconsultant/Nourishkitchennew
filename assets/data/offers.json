@@ -1,0 +1,24 @@
+{
+  "offers": [
+    {
+      "title": "\u20b90 Delivery* (Limited Slots)",
+      "tag": "Cloud Kitchen",
+      "desc": "Free delivery on select pin codes during off-peak hours. *Conditions apply."
+    },
+    {
+      "title": "Monthly Tiffin Subscription",
+      "tag": "Tiffin",
+      "desc": "Save more with 26-day plans. Custom spice level & add-ons available."
+    },
+    {
+      "title": "Cafe Happy Hours",
+      "tag": "Cafe",
+      "desc": "Get combo pricing on beverages + snacks during evening rush."
+    },
+    {
+      "title": "Party & Corporate Platters",
+      "tag": "Bulk Orders",
+      "desc": "Curated platters for meetings, birthdays & events \u2014 veg/non-veg options."
+    }
+  ]
+}
